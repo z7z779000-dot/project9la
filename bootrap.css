@@ -1,0 +1,51 @@
+.nav-btn{
+    background-color: rgb(153, 82, 82);
+    color: white;
+}
+
+.nav-btn:hover{
+    background-color: rgb(151, 50, 50);
+    color: white;
+}
+
+.logo{
+    width: 80px;
+    height: 50px;
+}
+
+.carousel-item img{
+    height: 80vh;
+}
+
+.products img{
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+}
+
+.products h1{
+    font-weight: 300;
+    font-size: 25px;
+}
+
+.products p{
+    font-weight: 200;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.footer li{
+    list-style: none;
+    margin: 10px 0;
+}
+.main-footer{
+    background-color: brown;
+    padding: 15px;
+    color: white;
+}
+
+.container{
+    margin-top: 100px;
+}
+
+
